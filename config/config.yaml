@@ -1,0 +1,15 @@
+application:
+  name: AI Incident Resolution Agent
+
+server:
+  hostname: rhel-server
+  ip: 1.1.1.1
+  #ip: config["server"]["ip"]
+  username: mqm
+  password: password@123
+
+mq:
+  queue_manager: QM1
+  listener: LISTENER.TCP
+
+#This file is to connect to Linux server

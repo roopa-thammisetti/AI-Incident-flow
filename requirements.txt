@@ -1,0 +1,4 @@
+ssh.connect(server, username, password)
+
+PyYAML → Read config.yaml
+Paramiko → Connect to Linux server (Module 2)
